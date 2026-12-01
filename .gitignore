@@ -1,0 +1,6 @@
+/bin/
+/src/parser_generated.go
+/y.output
+.DS_Store
+.idea/
+.vscode/
